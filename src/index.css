@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Saffron Aesthetic Palette */
+  --color-brand-50: #FFF9F2;       /* Soft, warm cream background */
+  --color-brand-100: #FFEAD4;      /* Light saffron tint for subtle highlights */
+  --color-brand-500: #FF9933;      /* Vibrant Saffron core color */
+  --color-brand-600: #E67E22;      /* Deeper saffron/amber for hover states/links */
+  --color-brand-700: #C35210;      /* Dark burnt saffron for high-contrast accents */
+  
+  /* Neutral pairings to anchor the saffron */
+  --color-dark-800: #2C2520;       /* Rich, warm dark charcoal for text clarity */
+  --color-dark-900: #1C1510;       /* Deep espresso black for structural headers */
+  --color-border-minimal: #EADBC8; /* Soft terracotta-tinted border */
+}
+
+body {
+  background-color: var(--color-brand-50);
+  color: var(--color-dark-800);
+}
+
+/* Custom Scrollbar Styling for Table Previews */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(230, 126, 34, 0.2); /* Soft saffron thumb */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(230, 126, 34, 0.4); /* Darker saffron on hover */
+}
+
+/* Elegant selection highlight */
+::selection {
+  background-color: var(--color-brand-100); /* Warm saffron tint selection background */
+  color: var(--color-brand-700);            /* Dark saffron text selection color */
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Excel DB Studio",
+  "description": "An elegant, highly readable Excel to DB import and export utility with smart column mapping and dynamic schema table management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
